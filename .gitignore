@@ -1,0 +1,4 @@
+deliverables/signing-key/
+*.jks
+*.keystore
+keystore.properties
